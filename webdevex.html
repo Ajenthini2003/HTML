@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Bloom | Flower shop</title>
+        <style>
+         * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+            body {
+  line-height: 1.6;
+  color: #333;
+}
+            .container {
+  max-width: 1100px;
+  margin:30px auto;
+  padding: 20px}
+            .logo{
+                font-size: 30px;
+                color: white;
+                font-weight: bold;
+                font-weight: bold;
+                 font-family: Arial, Helvetica, sans-serif;
+            }
+            ul{
+                display: flex;
+                justify-content: flex-end;
+                gap: 20px;
+                list-style: none;
+            
+            }
+            nav a{
+                text-decoration: none;
+                font-weight: bold;
+                color: white;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            header{
+                background-color:#ffb6c1;
+                padding: 20px 0;
+            }
+          #hero{
+            background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+             font-family: Arial, Helvetica, sans-serif;
+          }
+          #hero .btn {
+   display:inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #fff;
+              color: #ff69b4;
+             border-radius: 5px;
+             text-decoration: none;
+             font-weight: bold;
+              font-family: Arial, Helvetica, sans-serif;
+           }
+           #services{
+            margin-top: 50px;
+           
+           }
+           .AA{
+            display: flex;
+            margin-top: 20px;
+             gap: 20px;
+              flex-wrap: wrap;
+           }
+           .BB{
+           
+  flex: 1;
+  background: #fdf0f5;
+  padding: 20px;
+  border-radius: 10px;
+   font-family: Arial, Helvetica, sans-serif;
+  
+
+           }
+           #about{
+            margin: 50px 0;
+           }
+           form{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+           }
+           input,textarea{
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc ;
+           }
+           button{
+             background: #ff69b4;
+               color: white;
+               border-radius: 5px;
+               border-color: #ff69b4;
+               padding: 10px;
+               cursor: pointer;
+
+           }
+        </style>
+        
+    </head>
+    <body>
+        <header>
+        <nav class="container">
+            <div class="logo">Bloom</div>
+            <div>
+                <ul>
+                   <li><a href="home">Home</a></li>
+                   <li><a href="Services">Services</a></li> 
+                   <li><a href="About">About</a></li> 
+                   <li><a href="Contact">Contact</a></li> 
+                </ul>
+            </div>
+        </nav>
+        </header>
+
+        <section id="hero">
+            <div>
+                <h2>Fresh Flower Delivered Daily</h2>
+                <p>Brighten someone's dfay with our beautiful arrangements</p>
+                <a href="#" class="btn">Order Now</a>
+            </div>
+        </section>
+
+        <section id="services" class="container">
+            <h2>Our Services</h2>
+            <div class="AA">
+               
+                    <div class="BB">
+                    <h3>Bouquet Design</h3>
+                    <p>Costom bouquets for all occations:weddings,birthdays,anniversaries.</p>
+                    </div>
+                    <div class="BB">
+                    <h3>Event decoration</h3>
+                    <p>Elegant floral decoration for events and venues</p>
+                    </div>
+                    <div class="BB">
+                    <h3>Flower Subscription</h3>
+                    <p>Weekly pr monbthly flower deliveries for home or office</p>
+                    </div>
+                
+            </div>
+        </section>
+
+        <section id="about">
+            <div>
+                <h2><b>About Us</b></h2>
+                <p>At bloom,we beleive flowers have the power to unlift,inspire,and connect. Since 2010,we've been creating stunning floral arrangements with love and care.</p>
+
+            </div>
+        </section>
+
+        <section id="Contact" class="container">
+            <div>
+                <h2>Contact Us</h2>
+                <form>
+                    <input type="text" placeholder="Your Name">
+                    <input type="text" placeholder="Your Email">
+                     <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+        
+    </body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #fafafa;
+      color: #333;
+    }
+    header {
+      background-color: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    .about, .projects, .contact {
+      margin-bottom: 50px;
+    }
+    .projects-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+    }
+    .project {
+      background: white;
+      border-radius: 6px;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .project h3 {
+      margin-top: 0;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>John Doe</h1>
+  <p>Web Developer & Designer</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m John, a passionate web developer specializing in building clean and responsive websites. I love turning ideas into reality using code.</p>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="projects-list">
+      <div class="project">
+        <h3>Project One</h3>
+        <p>A responsive website for a local restaurant, featuring online menus and reservations.</p>
+      </div>
+      <div class="project">
+        <h3>Project Two</h3>
+        <p>E-commerce store built with clean design and smooth checkout experience.</p>
+      </div>
+      <div class="project">
+        <h3>Project Three</h3>
+        <p>Portfolio site with interactive animations and modern UI.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: john.doe@example.com</p>
+    <p>Phone: +1 234 567 8901</p>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 John Doe. All rights reserved.
+</footer>
+
+</body>
+</html>
